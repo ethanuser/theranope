@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en" data-theme="dark" data-app="theranope">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Theranope</title>
+<link rel="stylesheet" href="vendor/ui-kit/kit.css">
+<script src="vendor/ui-kit/kit.js" data-app="theranope"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Lexend:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="show.css?v=20261202001239">
+</head>
+<body>
+<main class="stage" id="stage" aria-live="polite">
+  <div class="scene" id="scene"></div>
+
+  <aside class="side">
+    <div class="meter" id="meter">
+      <h4>P-O-METER</h4>
+      <div class="tube" id="tube"><div class="fill" id="fill"></div></div>
+      <div class="pval" id="pval">p = 0.62</div>
+    </div>
+    <div class="pile" id="pile">
+      <h4 id="flagCount">NONE YET</h4>
+      <div class="slots" id="slots"></div>
+    </div>
+  </aside>
+
+  <div class="freeze" id="freeze" hidden>
+    <div class="ask-head">
+      <span class="ask-label" id="freezeWord"></span>
+      <span class="ask-q" id="freezeQ"></span>
+      <span class="verdict" id="verdict" hidden></span>
+    </div>
+    <div class="opts" id="opts"></div>
+  </div>
+
+  <div class="dialog" id="dialog">
+    <div class="portrait" id="portrait"></div>
+    <div class="dtext">
+      <div class="who" id="who"></div>
+      <p id="line"></p>
+    </div>
+    <span class="more" id="more">&#9660;</span>
+  </div>
+
+</main>
+
+<footer class="dock" aria-label="Presenter controls">
+  <div class="presenter" id="presenter" hidden>
+    <span id="pBeat">1/1</span><span id="pTime">0:00</span>
+  </div>
+  <div class="pcase" id="pCase"></div>
+  <nav class="controls" id="controls">
+  <button class="icon-btn" id="prevBtn" title="Back (← or P)"><i data-icon="chevron-left"></i></button>
+  <button class="icon-btn" id="nextBtn" title="Next (→, Space or N)"><i data-icon="chevron-right"></i></button>
+  <span class="sep"></span>
+  <button class="icon-btn" id="caseBtn" title="Case File (C)"><i data-icon="list"></i></button>
+  <button class="icon-btn" id="fsBtn" title="Fullscreen (F)"><i data-icon="fullscreen"></i></button>
+  <button class="icon-btn" data-sound-toggle data-key="M"></button>
+  <button class="icon-btn" id="settingsBtn" title="Settings (,)"><i data-icon="settings"></i></button>
+  </nav>
+</footer>
+
+<section class="casefile" id="casefile" hidden aria-label="Case File"></section>
+
+<script src="sprites.js?v=20261202001239"></script>
+<script src="tricks.js?v=20261202001239"></script>
+<script src="show.js?v=20261202001239"></script>
+</body>
+</html>
