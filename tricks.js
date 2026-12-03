@@ -733,7 +733,7 @@
         bg(root, "bg-board");
         const cards = [
           ["OPEN LABEL", "Everyone knew they got Ragus. They FEEL better!", "patient", { X: "#e8a33d" }],
-          ["COMPOSITE", "Death OR stroke OR unplanned hospitalization", "heart", {}],
+          ["COMPOSITE", "“Heart events” down 30%! (Counts death, stroke, OR any unplanned hospital visit.)", "heart", {}],
           ["RESPONDERS", "28% responded. We only show those 28%.", "jogger", { X: "#e8a33d" }],
         ];
         cards.forEach(([h, b, icon, over], i) => {
@@ -746,7 +746,7 @@
       },
     }],
     q: "What's wrong with how Liz measured success on these three cards?",
-    choices: ["No blinding, a lopsided composite, and responders with no comparison", "Too few patients (low power)", "Too many looks at the data", "Stage migration"],
+    choices: ["No blinding, a padded composite, and responders with no comparison", "Too few patients (low power)", "Too many looks at the data", "Stage migration"],
     answer: 0,
     refs: [["Ferreira-Gonzalez et al. 2007, Problems with composite end points (BMJ)", "https://doi.org/10.1136/bmj.39136.682083.AE"]],
     slides: "Clinical Trials and Meta-analysis deck: blinding 38, endpoints 39-41, responders 50",
@@ -1213,15 +1213,15 @@
       "choices": [
         "Low power: too few patients to judge success fairly",
         "Multiplicity: too many outcomes tested at once",
-        "Selection bias: only volunteers were enrolled",
-        "Measurement: unblinded, lopsided, no comparison"
+        "Selection bias: only health-conscious volunteers enrolled",
+        "Measurement: unblinded, padded composite, no comparison"
       ],
       "answer": 3,
       "why": [
         "Sample size isn't the issue on these cards.",
         "Nothing was tested many times. Each card shows one misleading measure.",
         "Who enrolled isn't the issue. How success was measured is.",
-        "Each card has its own flaw: feelings judged unblinded, death lumped with hospital visits, responders with no comparison."
+        "Each card has its own flaw: feelings judged unblinded, a composite padded with minor hospital visits (they drive the 30%, not deaths or strokes), and responders with no comparison."
       ]
     },
     "dropouts": {
